@@ -43,7 +43,7 @@ These show association, not causation.
 
 1. Download `cardio_train.csv` and place it in the same folder as the notebook.
 2. Install the libraries: `pip install -r requirements.txt`
-3. Open `Cardiovascular_Disease.ipynb` in Jupyter and run all cells.
+3. Open `Cardiovascular Disease.ipynb` in Jupyter and run all cells.
 
 ## Next steps
 
